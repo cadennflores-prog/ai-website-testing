@@ -3,50 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Website</title>
+    <title>AI Helper</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header>
-      <div class="nav-inner">
-        <a class="brand" href="#">My Website</a>
-        <nav aria-label="Primary">
-          <a href="#features">Features</a>
-          <a href="#guides">Guides</a>
-          <a href="#support">Support</a>
-        </nav>
-      </div>
-    </header>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-wrap">
+          <span class="status-dot" aria-hidden="true"></span>
+          <div>
+            <h1 id="helper-title">AI Helper</h1>
+            <p id="helper-subtitle">Ask a question or pick a starter prompt below</p>
+          </div>
+        </div>
+        <button id="clear-btn" class="ghost-btn" type="button">New Chat</button>
+      </header>
 
-    <main>
-      <section class="hero">
-        <h1>Welcome to My Website</h1>
-        <p>
-          Explore guides, features, and answers right on this page. Click the helper button in the
-          bottom-right corner to search site topics with no external API keys.
-        </p>
-      </section>
+      <main id="chat-log" class="chat-log" aria-live="polite"></main>
 
-      <section class="grid" id="features">
-        <article class="card">
-          <h2>Features &amp; Capabilities</h2>
-          <p>Browse core tools, section shortcuts, and answers for common visitor questions.</p>
-        </article>
-        <article class="card" id="guides">
-          <h2>Getting Started Guides</h2>
-          <p>Follow clear step-by-step instructions to get set up quickly.</p>
-        </article>
-        <article class="card" id="support">
-          <h2>Help &amp; Support</h2>
-          <p>Find troubleshooting steps or reach out if you need extra assistance.</p>
-        </article>
-      </section>
-    </main>
+      <div id="starter-row" class="starter-row" aria-label="Starter prompts"></div>
+
+      <form id="prompt-form" class="composer">
+        <input
+          id="prompt-input"
+          type="text"
+          placeholder="Ask anything or type /topics..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
 
     <script type="module">
-      import { initSiteHelper } from "./ai.js";
+      import { initHelperApp } from "./ai.js";
 
-      initSiteHelper({ dataUrl: "./data.json" });
+      initHelperApp();
     </script>
   </body>
 </html>
