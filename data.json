@@ -1,0 +1,58 @@
+{
+  "siteTitle": "My Website",
+  "helper": {
+    "title": "Site Helper",
+    "placeholder": "Ask about this site...",
+    "welcomeMessage": "Hi! Ask me about features, guides, or support and I will find the matching info on this page.",
+    "fallbackMessage": "I could not find an exact match for that question. Try asking about Getting Started, Features & Capabilities, or Help & Support."
+  },
+  "knowledgeBase": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "keywords": [
+        "start",
+        "begin",
+        "setup",
+        "install",
+        "how",
+        "guide",
+        "first",
+        "step"
+      ],
+      "answer": "You can get started by reviewing the Getting Started guide and following the setup steps in order.",
+      "url": "#guides"
+    },
+    {
+      "id": "features",
+      "title": "Features & Capabilities",
+      "keywords": [
+        "feature",
+        "features",
+        "what",
+        "can",
+        "do",
+        "tool",
+        "tools"
+      ],
+      "answer": "This page highlights key features, setup guides, and quick support options for visitors.",
+      "url": "#features"
+    },
+    {
+      "id": "support",
+      "title": "Help & Support",
+      "keywords": [
+        "help",
+        "support",
+        "contact",
+        "issue",
+        "problem",
+        "error",
+        "stuck",
+        "human"
+      ],
+      "answer": "If you hit a snag or need extra assistance, head to the Support section for help options.",
+      "url": "#support"
+    }
+  ]
+}
